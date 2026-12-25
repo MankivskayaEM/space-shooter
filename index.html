@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Shooter</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main class="game">
+    <section class="board" aria-label="Game board">
+      <canvas id="game-canvas" role="img" aria-label="Player ship and alien ships"></canvas>
+    </section>
+
+    <aside class="panel">
+      <dl class="stats" aria-live="polite">
+        <div><dt>Score:</dt><dd id="score">0</dd></div>
+        <div><dt>Speed:</dt><dd id="speed">01</dd></div>
+      </dl>
+
+      <form id="start-form" class="start-form">
+        <label for="speed-select">Speed</label>
+        <select id="speed-select" name="speed"></select>
+        <button id="start-button" type="submit">Start</button>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+      <p class="hint">Controls: ← → (or A / D) to move, Space to shoot.</p>
+    </aside>
+  </main>
+</body>
+</html>
